@@ -44,7 +44,7 @@ export default function EmeraldBag() {
           <aside className={styles.bagSummary} aria-label="Order summary">
             <h2>Order summary</h2>
             <p><span>Subtotal</span><strong>{formatPrice(total)}</strong></p>
-            <CheckoutButton cartPath="/emerald/bag" />
+            <CheckoutButton />
           </aside>
         </div>
       )}
